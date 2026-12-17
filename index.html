@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Records System</title>
+</head>
+
+<body>
+  <main>
+    <h1>Student Records System</h1>
+    <p>Class demonstration. Fictional records only.</p>
+
+    <!-- LOGIN -->
+    <form id="login">
+      <h2>Admin Sign In</h2>
+
+      <label>
+        Email
+        <input id="email" type="email" required />
+      </label>
+
+      <label>
+        Password
+        <input id="password" type="password" required />
+      </label>
+
+      <button type="submit">Sign In</button>
+
+      <button id="register" type="button">
+        Register
+      </button>
+    </form>
+
+    <p id="auth-message" role="status"></p>
+
+    <!-- APPLICATION -->
+    <section id="app" hidden>
+
+      <h2>Admin Dashboard</h2>
+
+      <p id="logged-user"></p>
+
+      <button id="logout" type="button">
+        Sign Out
+      </button>
+
+      <hr />
+
+      <!-- STUDENT FORM -->
+      <h2>Add or Edit Student</h2>
+
+      <form id="student-form">
+
+        <input id="student-id" type="hidden" />
+
+        <label>
+          Student Number
+          <input id="student-no" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+          First Name
+          <input id="first-name" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+          Last Name
+          <input id="last-name" required />
+        </label>
+
+        <br /><br />
+
+        <label>
+          Year Level
+          <select id="year" required>
+            <option value="">Choose year level</option>
+            <option value="1">First Year</option>
+            <option value="2">Second Year</option>
+            <option value="3">Third Year</option>
+            <option value="4">Fourth Year</option>
+          </select>
+        </label>
+
+        <br /><br />
+
+        <label>
+          Student Email
+          <input
+            id="student-email"
+            type="email"
+            required
+          />
+        </label>
+
+        <br /><br />
+
+        <label>
+          Course
+          <select id="course" required>
+            <option value="">Loading courses...</option>
+          </select>
+        </label>
+
+        <br /><br />
+
+        <button type="submit">
+          Save Student
+        </button>
+
+        <button id="clear" type="button">
+          Clear Form
+        </button>
+
+      </form>
+
+      <p id="message" role="status"></p>
+
+      <hr />
+
+      <!-- STUDENT LIST -->
+      <h2>Student Records</h2>
+
+      <label>
+        Search Student
+        <input
+          id="search"
+          type="search"
+          placeholder="Name or student number"
+        />
+      </label>
+
+      <button id="refresh" type="button">
+        Refresh Records
+      </button>
+
+      <p id="record-count"></p>
+
+      <ul id="list"></ul>
+
+      <hr />
+
+      <!-- COURSE REPORT -->
+      <h2>Course Report</h2>
+
+      <p>Select a course from the form above.</p>
+
+      <button id="count" type="button">
+        Count Students
+      </button>
+
+      <p id="report" role="status"></p>
+
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
